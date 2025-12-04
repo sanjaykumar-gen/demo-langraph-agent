@@ -1,0 +1,26 @@
+# --- FastAPI + Server ---
+fastapi
+uvicorn[standard]
+
+# --- LangGraph Core ---
+langgraph
+
+# --- LangChain Core ---
+langchain-core
+langchain-openai
+
+# --- Pydantic for schemas ---
+pydantic>=2.0
+
+# --- Streaming dependencies (Starlette comes with FastAPI) ---
+starlette>=0.37
+
+# --- For loading env variables ---
+python-dotenv
+
+# --- Optional utilities ---
+aiofiles
+requests
+
+azure-ai-inference
+openai>=1.0.0
